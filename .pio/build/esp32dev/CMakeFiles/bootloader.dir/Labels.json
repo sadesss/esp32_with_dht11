@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

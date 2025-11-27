@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/CMakeFiles/bootloader
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/CMakeFiles/bootloader.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/CMakeFiles/bootloader-complete.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/Users/Alya/Documents/PlatformIO/Projects/251125-215940-espidf-hello-world/.pio/build/esp32dev/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
